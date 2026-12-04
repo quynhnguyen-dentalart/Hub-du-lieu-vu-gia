@@ -4,3 +4,10 @@
 *.f32
 *.wav
 WORK/**/frames/
+*.MP4
+*.npy
+*.woff2
+WORK/**/proxy/
+WORK/**/thumbs/
+WORK/**/.hyperframes/
+WORK/**/renders/

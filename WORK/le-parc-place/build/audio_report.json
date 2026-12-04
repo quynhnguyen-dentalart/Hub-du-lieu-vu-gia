@@ -1,0 +1,42 @@
+{
+ "sfx": [
+  [
+   "paper swish (page peel)",
+   4.74
+  ],
+  [
+   "whoosh (spin)",
+   43.34
+  ],
+  [
+   "riser whoosh (light leak)",
+   66.16
+  ],
+  [
+   "impact (light leak)",
+   66.45
+  ],
+  [
+   "whoosh (blur flash)",
+   80.25
+  ],
+  [
+   "pop (77,4 HA)",
+   47.96
+  ],
+  [
+   "pop (cards)",
+   58.98
+  ],
+  [
+   "pop (4 tầng)",
+   68.84
+  ],
+  [
+   "end sting",
+   90.91
+  ]
+ ],
+ "dialog_LUFS_speech": -16.1,
+ "bgm_target_LUFS": -23.1
+}

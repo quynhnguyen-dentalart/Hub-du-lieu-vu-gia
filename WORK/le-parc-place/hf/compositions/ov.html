@@ -1,0 +1,271 @@
+<template>
+<style>
+@font-face{font-family:'BVP';font-style:italic;font-weight:300;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-300-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'BVP';font-style:italic;font-weight:300;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-ext-300-italic.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'BVP';font-style:italic;font-weight:300;font-display:block;src:url('assets/fonts/be-vietnam-pro-vietnamese-300-italic.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}
+@font-face{font-family:'BVP';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'BVP';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'BVP';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/be-vietnam-pro-vietnamese-400-normal.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}
+@font-face{font-family:'BVP';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'BVP';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-ext-700-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'BVP';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/be-vietnam-pro-vietnamese-700-normal.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}
+@font-face{font-family:'BVP';font-style:italic;font-weight:900;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-900-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'BVP';font-style:italic;font-weight:900;font-display:block;src:url('assets/fonts/be-vietnam-pro-latin-ext-900-italic.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'BVP';font-style:italic;font-weight:900;font-display:block;src:url('assets/fonts/be-vietnam-pro-vietnamese-900-italic.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}
+
+#root{position:absolute;inset:0;font-family:'BVP',sans-serif}
+.grp{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.stack{position:absolute;left:0;width:1080px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.top .stack{top:206px}
+.map .stack{top:300px}
+.end .stack{top:300px}
+.mainwrap{position:relative;display:block;text-align:center}
+.main{font-weight:900;font-style:italic;font-size:112px;line-height:1.08;letter-spacing:-1px;white-space:nowrap;padding:0 18px;
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.main.dark{background-image:linear-gradient(180deg,#2C6FE0 0%,#1A47B8 100%);filter:drop-shadow(4px 6px 8px rgba(0,0,0,.55))}
+.main.lit{position:absolute;left:0;top:0;width:100%}
+.c{background-image:linear-gradient(180deg,#10EBFF 0%,#02E0FE 45%,#00ACF6 100%);filter:drop-shadow(4px 6px 8px rgba(0,0,0,.55))}
+.y{background-image:linear-gradient(180deg,#FFFF57 0%,#F6FC12 45%,#DAA900 100%);filter:drop-shadow(4px 6px 8px rgba(0,0,0,.55))}
+.y4{background-image:linear-gradient(180deg,#FFFF57 0%,#F6FC12 45%,#DAA900 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900}
+.lbl{font-weight:300;font-style:italic;font-size:52px;color:#fff;line-height:1.05;margin-bottom:-6px;filter:drop-shadow(3px 4px 6px rgba(0,0,0,.6));white-space:nowrap}
+.sub{font-weight:400;font-size:50px;color:#fff;line-height:1.1;margin-top:-4px;filter:drop-shadow(3px 4px 6px rgba(0,0,0,.6));white-space:nowrap}
+.sub.low{position:absolute;top:1000px;left:0;width:1080px;text-align:center}
+.list{display:flex;gap:18px;align-items:baseline;font-weight:900;font-style:italic;font-size:96px;line-height:1.1;white-space:nowrap}
+.list.small{position:absolute;top:1050px;left:0;width:1080px;justify-content:center;font-size:58px}
+.list .w{background-image:linear-gradient(180deg,#10EBFF 0%,#02E0FE 45%,#00ACF6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(4px 6px 8px rgba(0,0,0,.55));padding:0 6px}
+.list.small .w{background-image:none;color:#fff}
+.list .dot{color:#fff;font-weight:300;font-style:normal;opacity:.8}
+.numwrap{position:absolute;top:640px;left:0;width:1080px;text-align:center}
+.num{display:inline-block;font-weight:900;font-style:italic;font-size:230px;line-height:1;letter-spacing:-4px;-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 24px}
+.addr{position:absolute;top:930px;left:0;width:1080px;display:flex;justify-content:center;align-items:center;gap:16px;font-size:46px;color:#fff;font-weight:400;filter:drop-shadow(0 0 10px rgba(0,0,0,.7))}
+.chip{position:absolute;left:230px;height:112px;display:flex;align-items:center}
+.chip .ln{display:block;width:120px;height:4px;background:#F6D21A;box-shadow:0 0 12px #F6D21A}
+.chip .tx{display:block;border:4px solid #F6D21A;border-radius:14px;padding:14px 34px;font-weight:700;font-size:56px;color:#fff;background:rgba(10,14,20,.55);box-shadow:0 0 22px rgba(246,210,26,.55),inset 0 0 14px rgba(246,210,26,.25)}
+.card{position:absolute;left:150px;width:780px;height:150px;display:flex;align-items:center;gap:30px;padding:0 34px;border:3px solid #02E0FE;border-radius:22px;background:rgba(6,18,28,.62);box-shadow:0 0 26px rgba(2,224,254,.5),inset 0 0 18px rgba(2,224,254,.18)}
+.card .ic{width:86px;height:86px;border-radius:50%;border:3px solid #F6D21A;display:flex;align-items:center;justify-content:center;color:#F6D21A;font-weight:900;font-style:italic;font-size:46px;box-shadow:0 0 14px rgba(246,210,26,.5)}
+.card .ct{font-weight:900;font-style:italic;font-size:58px;line-height:1.05;background-image:linear-gradient(180deg,#10EBFF,#00ACF6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card .cs{font-weight:400;font-size:38px;color:#e8f6ff}
+.bld{position:absolute;top:600px;left:340px;width:400px;height:380px}
+.tower{position:absolute;left:90px;top:0;width:220px;height:150px;border:3px solid rgba(255,255,255,.75);border-bottom:none;background:repeating-linear-gradient(180deg,transparent 0 24px,rgba(255,255,255,.25) 24px 26px)}
+.podium{position:absolute;left:0;top:150px;width:400px;height:230px;display:flex;flex-direction:column;border:3px solid rgba(255,255,255,.8)}
+.fl{flex:1;border-bottom:2px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:flex-start;padding-left:18px;background:rgba(2,224,254,0)}
+.fl span{font-weight:700;font-size:34px;color:#fff}
+.note{position:absolute;top:944px;left:752px;font-size:26px;color:rgba(255,255,255,.6);font-weight:300;font-style:italic}
+.name{position:absolute;top:1030px;left:0;width:1080px;text-align:center;font-weight:700;font-size:62px;color:#fff;letter-spacing:2px;filter:drop-shadow(3px 4px 6px rgba(0,0,0,.6))}
+.phone{top:1110px}
+.phone .num{font-size:120px;letter-spacing:-1px}
+
+</style>
+<div id="root" data-composition-id="ov" data-width="1080" data-height="1920" data-layout-allow-overlap>
+<div id="g1a" class="clip grp top" data-start="0.030" data-duration="1.530" data-track-index="1">
+<div class="stack"><div class="lbl" id="g1a-0">Mua căn hộ</div>
+<div class="mainwrap" id="g1a-1"><div class="main dark">TẶNG SLOT Ô TÔ</div><div class="main lit c">TẶNG SLOT Ô TÔ</div></div></div>
+</div>
+<div id="g1b" class="clip grp top" data-start="1.580" data-duration="1.550" data-track-index="2">
+<div class="stack"><div class="mainwrap" id="g1b-0"><div class="main dark">ĐỊNH DANH</div><div class="main lit c">ĐỊNH DANH</div></div>
+<div class="sub" id="g1b-1">trọn đời</div></div>
+</div>
+<div id="g1c" class="clip grp top" data-start="3.150" data-duration="1.620" data-track-index="1">
+<div class="stack"><div class="mainwrap" id="g1c-0"><div class="main lit c">TIN ĐƯỢC KHÔNG?</div></div></div>
+</div>
+<div id="g2a" class="clip grp top" data-start="6.460" data-duration="2.590" data-track-index="2">
+<div class="stack"><div class="list " id="g2a-0"><span class="w" id="g2a-0-w0">TẦNG ĐẸP?</span></div>
+<div class="list " id="g2a-1"><span class="w" id="g2a-1-w0">VIEW THOÁNG?</span></div>
+<div class="list " id="g2a-2"><span class="w" id="g2a-2-w0">TIỆN ÍCH?</span></div></div>
+</div>
+<div id="g2b" class="clip grp top" data-start="11.720" data-duration="1.880" data-track-index="1">
+<div class="stack"><div class="lbl" id="g2b-0">Mua nhà rồi</div>
+<div class="mainwrap" id="g2b-1"><div class="main dark">XE ĐỖ Ở ĐÂU?</div><div class="main lit c">XE ĐỖ Ở ĐÂU?</div></div></div>
+</div>
+<div id="g3a" class="clip grp top" data-start="13.780" data-duration="3.080" data-track-index="2">
+<div class="stack"><div class="lbl" id="g3a-0">Tại dự án</div>
+<div class="mainwrap" id="g3a-1"><div class="main dark">LE PARC PLACE</div><div class="main lit y">LE PARC PLACE</div></div>
+<div class="sub" id="g3a-2">ParkCity Hanoi</div></div>
+</div>
+<div id="g3b" class="clip grp top" data-start="16.900" data-duration="1.430" data-track-index="1">
+<div class="stack"><div class="lbl" id="g3b-0">Slot ô tô</div>
+<div class="mainwrap" id="g3b-1"><div class="main dark">ĐỊNH DANH</div><div class="main lit c">ĐỊNH DANH</div></div></div>
+</div>
+<div id="g3c" class="clip grp top" data-start="18.360" data-duration="1.670" data-track-index="2">
+<div class="stack"><div class="lbl" id="g3c-0">Hợp đồng mua bán</div>
+<div class="mainwrap" id="g3c-1"><div class="main dark">CHỖ ĐỂ XE RIÊNG</div><div class="main lit c">CHỖ ĐỂ XE RIÊNG</div></div></div>
+</div>
+<div id="g4a" class="clip grp top" data-start="20.260" data-duration="2.240" data-track-index="1">
+<div class="stack"><div class="mainwrap" id="g4a-0"><div class="main dark">ĐỊNH DANH</div><div class="main lit c">ĐỊNH DANH</div></div>
+<div class="sub" id="g4a-1">= chỗ đỗ được xác định cụ thể</div></div>
+</div>
+<div id="g4b" class="clip grp top" data-start="22.540" data-duration="3.920" data-track-index="2">
+<div class="stack"><div class="lbl" id="g4b-0">Trên mẫu hợp đồng ghi rõ</div>
+<div class="chip" id="g4b-1" style="top:760px"><span class="ln"></span><span class="tx">CĂN HỘ</span></div>
+<div class="chip" id="g4b-2" style="top:910px"><span class="ln"></span><span class="tx">TẦNG ĐỂ XE</span></div>
+<div class="chip" id="g4b-3" style="top:1060px"><span class="ln"></span><span class="tx">SỐ SLOT</span></div></div>
+</div>
+<div id="g5a" class="clip grp top" data-start="27.880" data-duration="2.840" data-track-index="1">
+<div class="stack"><div class="lbl" id="g5a-0">Tên văn bản</div>
+<div class="mainwrap" id="g5a-1"><div class="main dark">HỢP ĐỒNG MUA BÁN</div><div class="main lit c">HỢP ĐỒNG MUA BÁN</div></div>
+<div class="mainwrap" id="g5a-2"><div class="main dark">CHỖ ĐỂ XE</div><div class="main lit c">CHỖ ĐỂ XE</div></div></div>
+</div>
+<div id="g6a" class="clip grp top" data-start="30.960" data-duration="3.210" data-track-index="2">
+<div class="stack"><div class="lbl" id="g6a-0">Căn hộ hình thành trong tương lai</div>
+<div class="mainwrap" id="g6a-1"><div class="main dark">RÕ RÀNG</div><div class="main lit c">RÕ RÀNG</div></div>
+<div class="sub" id="g6a-2">rất đáng giá</div></div>
+</div>
+<div id="g6b" class="clip grp top" data-start="35.860" data-duration="4.080" data-track-index="1">
+<div class="stack"><div class="lbl" id="g6b-0">Đối chiếu ngay khi chọn mua</div>
+<div class="list " id="g6b-1"><span class="w" id="g6b-1-w0">VỊ TRÍ</span><span class="dot">·</span><span class="w" id="g6b-1-w1">THỜI HẠN</span></div>
+<div class="list " id="g6b-2"><span class="w" id="g6b-2-w0">CHI PHÍ</span><span class="dot">·</span><span class="w" id="g6b-2-w1">ĐIỀU KIỆN</span></div></div>
+</div>
+<div id="g6c" class="clip grp top" data-start="40.020" data-duration="3.540" data-track-index="2">
+<div class="stack"><div class="lbl" id="g6c-0">Gia đình có 1 hay</div>
+<div class="mainwrap" id="g6c-1"><div class="main dark">NHIỀU Ô TÔ?</div><div class="main lit c">NHIỀU Ô TÔ?</div></div>
+<div class="sub" id="g6c-2">tính phương án ngay từ đầu</div></div>
+</div>
+<div id="g7a" class="clip grp map" data-start="45.180" data-duration="6.800" data-track-index="1">
+<div class="stack"><div class="lbl" id="g7a-0">Le Parc Place nằm trong</div>
+<div class="mainwrap" id="g7a-1"><div class="main dark">PARKCITY HANOI</div><div class="main lit y">PARKCITY HANOI</div></div>
+<div class="numwrap" id="g7a-2"><div class="num y">77,4 HA</div></div>
+<div class="addr" id="g7a-3"><svg viewBox="0 0 24 32" width="34" height="46"><path d="M12 1C6 1 1.5 5.6 1.5 11.5 1.5 19.5 12 31 12 31s10.5-11.5 10.5-19.5C22.5 5.6 18 1 12 1z" fill="#F6D21A"/><circle cx="12" cy="11.5" r="4.2" fill="#0b1118"/></svg><span>Lê Trọng Tấn · Dương Nội, Hà Nội</span></div></div>
+</div>
+<div id="g7c" class="clip grp top" data-start="52.020" data-duration="3.460" data-track-index="2">
+<div class="stack"><div class="lbl" id="g7c-0">Căn hộ</div>
+<div class="mainwrap" id="g7c-1"><div class="main dark">2–4 PN</div><div class="main lit y">2–4 PN</div></div>
+<div class="mainwrap" id="g7c-2"><div class="main dark">+ BIỆT THỰ TRÊN KHÔNG</div><div class="main lit c">+ BIỆT THỰ TRÊN KHÔNG</div></div></div>
+</div>
+<div id="g7d" class="clip grp top" data-start="55.620" data-duration="2.360" data-track-index="1">
+<div class="stack"><div class="lbl" id="g7d-0">Tầm nhìn</div>
+<div class="mainwrap" id="g7d-1"><div class="main dark">CÔNG VIÊN · HỒ</div><div class="main lit c">CÔNG VIÊN · HỒ</div></div>
+<div class="sub" id="g7d-2">trung tâm</div></div>
+</div>
+<div id="g7e" class="clip grp map" data-start="58.060" data-duration="8.370" data-track-index="2">
+<div class="stack"><div class="lbl" id="g7e-0">Ngay trong khu đô thị</div>
+<div class="card" id="g7e-1" style="top:700px"><div class="ic">A</div><div><div class="ct">TRƯỜNG QUỐC TẾ</div><div class="cs">ParkCity Hanoi</div></div></div>
+<div class="card" id="g7e-2" style="top:875px"><div class="ic">C</div><div><div class="ct">PARKCITY CLUB</div><div class="cs">Thể thao · thư giãn</div></div></div>
+<div class="card" id="g7e-3" style="top:1050px"><div class="ic">L</div><div><div class="ct">TTTM THE LINC</div><div class="cs">Mua sắm</div></div></div>
+<div class="list small" id="g7e-4"><span class="w" id="g7e-4-w0">HỌC TẬP</span><span class="dot">·</span><span class="w" id="g7e-4-w1">SỨC KHỎE</span><span class="dot">·</span><span class="w" id="g7e-4-w2">MUA SẮM</span></div></div>
+</div>
+<div id="g8a" class="clip grp map" data-start="66.620" data-duration="6.690" data-track-index="1">
+<div class="stack"><div class="lbl" id="g8a-0">Bố trí</div>
+<div class="mainwrap" id="g8a-1"><div class="main dark"><b class='y4'>4</b> TẦNG ĐỖ XE NỔI</div><div class="main lit c"><b class='y4'>4</b> TẦNG ĐỖ XE NỔI</div></div>
+<div class="bld" id="g8a-2"><div class="tower"></div><div class="podium"><div class="fl" id="g8a-2-f0"><span>T4</span></div><div class="fl" id="g8a-2-f1"><span>T3</span></div><div class="fl" id="g8a-2-f2"><span>T2</span></div><div class="fl" id="g8a-2-f3"><span>T1</span></div></div></div>
+<div class="sub low" id="g8a-3">Ánh sáng &amp; thông gió tự nhiên</div>
+<div class="note" id="g8a-4">Hình minh họa</div></div>
+</div>
+<div id="g8b" class="clip grp top" data-start="75.560" data-duration="2.320" data-track-index="2">
+<div class="stack"><div class="mainwrap" id="g8b-0"><div class="main dark">VỊ TRÍ ĐỖ XE</div><div class="main lit c">VỊ TRÍ ĐỖ XE</div></div>
+<div class="sub" id="g8b-1">→ lối đi tới thang máy</div></div>
+</div>
+<div id="g8c" class="clip grp top" data-start="78.260" data-duration="2.170" data-track-index="1">
+<div class="stack"><div class="mainwrap" id="g8c-0"><div class="main dark">THUẬN TIỆN</div><div class="main lit c">THUẬN TIỆN</div></div>
+<div class="sub" id="g8c-1">mỗi ngày</div></div>
+</div>
+<div id="g9a" class="clip grp top" data-start="82.580" data-duration="3.920" data-track-index="2">
+<div class="stack"><div class="lbl" id="g9a-0">Để lại số điện thoại</div>
+<div class="mainwrap" id="g9a-1"><div class="main dark">NHẬN MẶT BẰNG</div><div class="main lit c">NHẬN MẶT BẰNG</div></div>
+<div class="sub" id="g9a-2">&amp; mẫu hợp đồng chỗ để xe</div></div>
+</div>
+<div id="g9b" class="clip grp end" data-start="86.520" data-duration="5.940" data-track-index="1">
+<div class="stack"><div class="lbl" id="g9b-0">NHẮN TIN NHẬN</div>
+<div class="mainwrap" id="g9b-1"><div class="main dark">MẶT BẰNG</div><div class="main lit c">MẶT BẰNG</div></div>
+<div class="mainwrap" id="g9b-2"><div class="main dark">&amp; MẪU HỢP ĐỒNG</div><div class="main lit c">&amp; MẪU HỢP ĐỒNG</div></div>
+<div class="name" id="g9b-3">NGUYỄN NAM</div>
+<div class="numwrap phone" id="g9b-4"><div class="num y">0986 254 566</div></div></div>
+</div>
+</div>
+<script>
+
+const tl = gsap.timeline({ paused: true });
+const A = {
+  light(sel, t){ const w=document.querySelector(sel); const lit=w.querySelector('.lit');
+    tl.fromTo(w,{opacity:0,y:46},{opacity:1,y:0,duration:0.26,ease:'power3.out'},t);
+    tl.fromTo(lit,{opacity:0},{opacity:1,duration:0.28,ease:'power1.in'},t+0.02); },
+  pop(sel, t){ tl.fromTo(sel,{opacity:0,scale:1.28},{opacity:1,scale:1,duration:0.10,ease:'back.out(2)'},t); },
+  word(sel, t){ tl.fromTo(sel,{opacity:0,filter:'blur(10px)',y:18},{opacity:1,filter:'blur(0px)',y:0,duration:0.12,ease:'power2.out'},t); },
+  fade(sel, t, d){ tl.fromTo(sel,{opacity:0,y:14},{opacity:1,y:0,duration:d,ease:'power2.out'},t); },
+  slide(sel, t){ tl.fromTo(sel,{opacity:0,x:-60,scale:0.92},{opacity:1,x:0,scale:1,duration:0.18,ease:'back.out(1.6)'},t); },
+  floor(sel, t){ tl.fromTo(sel,{backgroundColor:'rgba(2,224,254,0)',boxShadow:'0 0 0 rgba(2,224,254,0)'},{backgroundColor:'rgba(2,224,254,0.55)',boxShadow:'0 0 24px rgba(2,224,254,0.9)',duration:0.15,ease:'power2.out'},t); },
+};
+function fit(){ document.querySelectorAll('.mainwrap').forEach(w=>{ const ms=w.querySelectorAll('.main');
+    let fs=112; ms.forEach(m=>m.style.fontSize=fs+'px');
+    while(w.scrollWidth>840 && fs>70){ fs-=2; ms.forEach(m=>m.style.fontSize=fs+'px'); } });
+  document.querySelectorAll('.list:not(.small)').forEach(l=>{ let fs=96; while(l.scrollWidth>860 && fs>60){fs-=2;l.style.fontSize=fs+'px';} }); }
+document.fonts.ready.then(()=>{ fit();
+  A.fade("#g1a-0", 0.030, 0.18);
+  A.light("#g1a-1", 0.700);
+  A.light("#g1b-0", 1.600);
+  A.fade("#g1b-1", 2.260, 0.18);
+  A.pop("#g1c-0", 3.160);
+  A.word("#g2a-0-w0", 6.500);
+  A.word("#g2a-1-w0", 7.340);
+  A.word("#g2a-2-w0", 8.180);
+  A.fade("#g2b-0", 11.740, 0.18);
+  A.light("#g2b-1", 12.400);
+  A.fade("#g3a-0", 13.780, 0.18);
+  A.light("#g3a-1", 13.920);
+  A.fade("#g3a-2", 14.660, 0.18);
+  A.fade("#g3b-0", 16.920, 0.18);
+  A.light("#g3b-1", 17.700);
+  A.fade("#g3c-0", 18.380, 0.18);
+  A.light("#g3c-1", 19.140);
+  A.light("#g4a-0", 20.280);
+  A.fade("#g4a-1", 21.500, 0.18);
+  A.fade("#g4b-0", 22.540, 0.18);
+  A.slide("#g4b-1", 24.700);
+  A.slide("#g4b-2", 25.320);
+  A.slide("#g4b-3", 26.020);
+  A.fade("#g5a-0", 27.900, 0.18);
+  A.light("#g5a-1", 28.880);
+  A.light("#g5a-2", 29.920);
+  A.fade("#g6a-0", 30.960, 0.18);
+  A.light("#g6a-1", 32.740);
+  A.fade("#g6a-2", 33.500, 0.18);
+  A.fade("#g6b-0", 35.860, 0.18);
+  A.word("#g6b-1-w0", 36.200);
+  A.word("#g6b-1-w1", 37.160);
+  A.word("#g6b-2-w0", 37.700);
+  A.word("#g6b-2-w1", 38.400);
+  A.fade("#g6c-0", 40.020, 0.18);
+  A.light("#g6c-1", 40.720);
+  A.fade("#g6c-2", 41.600, 0.18);
+  A.fade("#g7a-0", 45.180, 0.18);
+  A.light("#g7a-1", 46.700);
+  A.pop("#g7a-2", 47.960);
+  A.fade("#g7a-3", 49.620, 0.18);
+  A.fade("#g7c-0", 52.800, 0.18);
+  A.light("#g7c-1", 53.300);
+  A.light("#g7c-2", 54.620);
+  A.fade("#g7d-0", 56.120, 0.18);
+  A.light("#g7d-1", 56.640);
+  A.fade("#g7d-2", 57.400, 0.18);
+  A.fade("#g7e-0", 58.060, 0.18);
+  A.slide("#g7e-1", 58.980);
+  A.slide("#g7e-2", 60.600);
+  A.slide("#g7e-3", 61.440);
+  A.word("#g7e-4-w0", 63.400);
+  A.word("#g7e-4-w1", 64.500);
+  A.word("#g7e-4-w2", 65.360);
+  A.fade("#g8a-0", 68.180, 0.18);
+  A.light("#g8a-1", 68.840);
+  A.fade("#g8a-2", 69.900, 0.3);
+  A.floor("#g8a-2-f3", 70.360);
+  A.floor("#g8a-2-f2", 70.550);
+  A.floor("#g8a-2-f1", 70.750);
+  A.floor("#g8a-2-f0", 70.980);
+  A.fade("#g8a-3", 71.640, 0.18);
+  A.fade("#g8a-4", 69.900, 0.18);
+  A.light("#g8b-0", 75.580);
+  A.fade("#g8b-1", 76.580, 0.18);
+  A.light("#g8c-0", 78.280);
+  A.fade("#g8c-1", 79.940, 0.18);
+  A.fade("#g9a-0", 82.600, 0.18);
+  A.light("#g9a-1", 83.860);
+  A.fade("#g9a-2", 84.760, 0.18);
+  A.fade("#g9b-0", 86.600, 0.18);
+  A.light("#g9b-1", 86.750);
+  A.light("#g9b-2", 86.920);
+  A.fade("#g9b-3", 87.400, 0.18);
+  A.pop("#g9b-4", 87.620);
+  window.__timelines["ov"] = tl;
+});
+
+</script>
+</template>
