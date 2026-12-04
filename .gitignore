@@ -11,3 +11,6 @@ WORK/**/proxy/
 WORK/**/thumbs/
 WORK/**/.hyperframes/
 WORK/**/renders/
+WORK/**/build/work-*/
+WORK/**/build/.overlay.hf-transaction-*/
+WORK/**/*.log
