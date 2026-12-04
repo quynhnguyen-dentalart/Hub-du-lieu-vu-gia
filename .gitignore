@@ -14,3 +14,4 @@ WORK/**/renders/
 WORK/**/build/work-*/
 WORK/**/build/.overlay.hf-transaction-*/
 WORK/**/*.log
+WORK/**/build/.overlay*.hf-transaction-*/
