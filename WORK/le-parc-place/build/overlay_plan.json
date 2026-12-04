@@ -89,7 +89,7 @@
   "id": "g3a",
   "start": 13.78,
   "end": 16.86,
-  "band": "top",
+  "band": "chest",
   "items": [
    {
     "kind": "lbl",
@@ -207,7 +207,7 @@
   "id": "g5a",
   "start": 27.88,
   "end": 30.72,
-  "band": "top",
+  "band": "chest",
   "items": [
    {
     "kind": "lbl",

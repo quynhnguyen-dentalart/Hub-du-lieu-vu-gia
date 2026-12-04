@@ -1,0 +1,142 @@
+{
+ "R1": {
+  "programs": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "bit_rate": "12859295"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "263076"
+   }
+  ],
+  "format": {
+   "duration": "92.460000",
+   "bit_rate": "13127630"
+  }
+ },
+ "R31": {
+  "I": -14.1,
+  "LRA": 1.7,
+  "TP": -1.8
+ },
+ "R7": {
+  "n_pauses": 50,
+  "max_ms": 370,
+  "over400": []
+ },
+ "R32": {
+  "dialog": -13.1,
+  "bgm": -23.0,
+  "diff_LU": 9.9
+ },
+ "R19": {
+  "n": 32,
+  "median_ms": 20.0,
+  "min_ms": 0,
+  "max_ms": 60
+ },
+ "R28": {
+  "boundaries": 23,
+  "stylized": 4,
+  "hard_pct": 82.6
+ },
+ "R6": {
+  "A_shots": 5,
+  "A_mean": 3.09,
+  "A_min": 0.6,
+  "A_max": 4.78,
+  "all_shots": 24,
+  "all_mean": 3.85
+ },
+ "R21_R23": {
+  "A_pct": 16.7,
+  "B_footage_pct": 44.2,
+  "mograph_pct": 39.1
+ },
+ "R20": {
+  "face_H_pct_median": 15.0,
+  "p10": 13.6,
+  "p90": 15.6,
+  "faceY_median": 37.0,
+  "faceX_median": 50.8
+ },
+ "R16_face_text_overlap_frames": [
+  [
+   14.2,
+   3512
+  ],
+  [
+   14.4,
+   6490
+  ],
+  [
+   14.6,
+   6933
+  ],
+  [
+   14.8,
+   3788
+  ],
+  [
+   15.0,
+   5460
+  ],
+  [
+   29.6,
+   6553
+  ],
+  [
+   29.8,
+   6160
+  ],
+  [
+   30.0,
+   7812
+  ],
+  [
+   30.2,
+   6597
+  ],
+  [
+   30.4,
+   6256
+  ],
+  [
+   30.6,
+   6242
+  ]
+ ],
+ "R16_text_bands_Aroll": {
+  "n": 41,
+  "top_min": 17.4,
+  "bottom_max": 58.5,
+  "left_min": 16.7,
+  "right_max": 99.1
+ },
+ "R35_A": {
+  "luma": 111.1,
+  "std": 46.5,
+  "sat_pct": 39.9,
+  "R_minus_B": 39.3,
+  "p2": 34.9,
+  "p98": 204.0,
+  "clip_pct": 0.1
+ },
+ "R35_B": {
+  "luma": 128.7,
+  "std": 41.2,
+  "sat_pct": 32.3,
+  "R_minus_B": 38.7,
+  "p2": 33.0,
+  "p98": 203.2,
+  "clip_pct": 0.1
+ }
+}
