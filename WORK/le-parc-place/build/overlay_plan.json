@@ -2,7 +2,7 @@
  {
   "id": "g1a",
   "start": 0.03,
-  "end": 1.56,
+  "end": 3.13,
   "band": "top",
   "items": [
    {
@@ -16,25 +16,11 @@
     "text": "TẶNG SLOT Ô TÔ",
     "at": 0.7,
     "style": "c"
-   }
-  ]
- },
- {
-  "id": "g1b",
-  "start": 1.58,
-  "end": 3.13,
-  "band": "top",
-  "items": [
-   {
-    "kind": "main",
-    "text": "ĐỊNH DANH",
-    "at": 1.6,
-    "style": "c"
    },
    {
     "kind": "sub",
-    "text": "trọn đời",
-    "at": 2.26,
+    "text": "định danh · trọn đời",
+    "at": 1.6,
     "style": ""
    }
   ]
@@ -93,7 +79,7 @@
    },
    {
     "kind": "main",
-    "text": "XE ĐỖ Ở ĐÂU?",
+    "text": "XE ĐỖ ĐÂU?",
     "at": 12.4,
     "style": "c"
    }
@@ -160,7 +146,7 @@
    {
     "kind": "main",
     "text": "CHỖ ĐỂ XE RIÊNG",
-    "at": 19.14,
+    "at": 18.7,
     "style": "c"
    }
   ]
@@ -179,8 +165,8 @@
    },
    {
     "kind": "sub",
-    "text": "= chỗ đỗ được xác định cụ thể",
-    "at": 21.5,
+    "text": "= chỗ đỗ cụ thể",
+    "at": 20.96,
     "style": ""
    }
   ]
@@ -238,7 +224,7 @@
    {
     "kind": "main",
     "text": "CHỖ ĐỂ XE",
-    "at": 29.92,
+    "at": 29.42,
     "style": "c"
    }
   ]
@@ -264,7 +250,7 @@
    {
     "kind": "sub",
     "text": "rất đáng giá",
-    "at": 33.5,
+    "at": 33.02,
     "style": ""
    }
   ]
@@ -374,7 +360,7 @@
    {
     "kind": "main",
     "text": "+ BIỆT THỰ TRÊN KHÔNG",
-    "at": 54.62,
+    "at": 54.1,
     "style": "c"
    }
   ]
@@ -469,8 +455,8 @@
    },
    {
     "kind": "sub",
-    "text": "Ánh sáng & thông gió tự nhiên",
-    "at": 71.64,
+    "text": "Ánh sáng · gió tự nhiên",
+    "at": 71.62,
     "style": "low"
    },
    {
@@ -495,8 +481,8 @@
    },
    {
     "kind": "sub",
-    "text": "→ lối đi tới thang máy",
-    "at": 76.58,
+    "text": "→ lối đi thang máy",
+    "at": 76.56,
     "style": ""
    }
   ]

@@ -2,7 +2,7 @@
 import json, subprocess, numpy as np, cv2, math, sys
 W, H, FPS = 1080, 1920, 30
 SRC = "source/"
-CAL = 0.86  # Haar proxy->output calibration (measured)
+CAL = 1.00  # Haar proxy->output calibration (re-measured on base v1)
 TOTAL = json.load(open("build/timeline_audio.json"))["total"]
 A = json.load(open("analysis_src.json"))
 

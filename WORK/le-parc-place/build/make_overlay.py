@@ -16,26 +16,25 @@ faces = "\n".join(
 #       pop (heavy number pop), num (huge number pop), chip (yellow callout), card (cyan glass card), addr (pin + text),
 #       floors (podium schematic), note (tiny disclaimer)
 G = [
- ("g1a", 0.03, 1.56, "top", [("lbl","Mua căn hộ",0.03,""),("main","TẶNG SLOT Ô TÔ",0.70,"c")]),
- ("g1b", 1.58, 3.13, "top", [("main","ĐỊNH DANH",1.60,"c"),("sub","trọn đời",2.26,"")]),
+ ("g1a", 0.03, 3.13, "top", [("lbl","Mua căn hộ",0.03,""),("main","TẶNG SLOT Ô TÔ",0.70,"c"),("sub","định danh · trọn đời",1.60,"")]),
  ("g1c", 3.15, 4.77, "top", [("pop","TIN ĐƯỢC KHÔNG?",3.16,"c")]),
  ("g2a", 6.46, 9.05, "top", [("list","TẦNG ĐẸP?",6.50,"c"),("list","VIEW THOÁNG?",7.34,"c"),("list","TIỆN ÍCH?",8.18,"c")]),
- ("g2b", 11.72,13.60, "top", [("lbl","Mua nhà rồi",11.74,""),("main","XE ĐỖ Ở ĐÂU?",12.40,"c")]),
+ ("g2b", 11.72,13.60, "top", [("lbl","Mua nhà rồi",11.74,""),("main","XE ĐỖ ĐÂU?",12.40,"c")]),
  ("g3a", 13.78,16.86, "top", [("lbl","Tại dự án",13.78,""),("main","LE PARC PLACE",13.92,"y"),("sub","ParkCity Hanoi",14.66,"")]),
  ("g3b", 16.90,18.33, "top", [("lbl","Slot ô tô",16.92,""),("main","ĐỊNH DANH",17.70,"c")]),
- ("g3c", 18.36,20.03, "top", [("lbl","Hợp đồng mua bán",18.38,""),("main","CHỖ ĐỂ XE RIÊNG",19.14,"c")]),
- ("g4a", 20.26,22.50, "top", [("main","ĐỊNH DANH",20.28,"c"),("sub","= chỗ đỗ được xác định cụ thể",21.50,"")]),
+ ("g3c", 18.36,20.03, "top", [("lbl","Hợp đồng mua bán",18.38,""),("main","CHỖ ĐỂ XE RIÊNG",18.70,"c")]),
+ ("g4a", 20.26,22.50, "top", [("main","ĐỊNH DANH",20.28,"c"),("sub","= chỗ đỗ cụ thể",20.96,"")]),
  ("g4b", 22.54,26.46, "top", [("lbl","Trên mẫu hợp đồng ghi rõ",22.54,""),("chip","CĂN HỘ",24.70,"0"),("chip","TẦNG ĐỂ XE",25.32,"1"),("chip","SỐ SLOT",26.02,"2")]),
- ("g5a", 27.88,30.72, "top", [("lbl","Tên văn bản",27.90,""),("main","HỢP ĐỒNG MUA BÁN",28.88,"c"),("main","CHỖ ĐỂ XE",29.92,"c")]),
- ("g6a", 30.96,34.17, "top", [("lbl","Căn hộ hình thành trong tương lai",30.96,""),("main","RÕ RÀNG",32.74,"c"),("sub","rất đáng giá",33.50,"")]),
+ ("g5a", 27.88,30.72, "top", [("lbl","Tên văn bản",27.90,""),("main","HỢP ĐỒNG MUA BÁN",28.88,"c"),("main","CHỖ ĐỂ XE",29.42,"c")]),
+ ("g6a", 30.96,34.17, "top", [("lbl","Căn hộ hình thành trong tương lai",30.96,""),("main","RÕ RÀNG",32.74,"c"),("sub","rất đáng giá",33.02,"")]),
  ("g6b", 35.86,39.94, "top", [("lbl","Đối chiếu ngay khi chọn mua",35.86,""),("list","VỊ TRÍ · THỜI HẠN",36.20,"c|37.16"),("list","CHI PHÍ · ĐIỀU KIỆN",37.70,"c|38.40")]),
  ("g6c", 40.02,43.56, "top", [("lbl","Gia đình có 1 hay",40.02,""),("main","NHIỀU Ô TÔ?",40.72,"c"),("sub","tính phương án ngay từ đầu",41.60,"")]),
  ("g7a", 45.18,51.98, "map", [("lbl","Le Parc Place nằm trong",45.18,""),("main","PARKCITY HANOI",46.70,"y"),("num","77,4 HA",47.96,"y"),("addr","Lê Trọng Tấn · Dương Nội, Hà Nội",49.62,"")]),
- ("g7c", 52.02,55.48, "top", [("lbl","Căn hộ",52.80,""),("main","2–4 PN",53.30,"y"),("main","+ BIỆT THỰ TRÊN KHÔNG",54.62,"c")]),
+ ("g7c", 52.02,55.48, "top", [("lbl","Căn hộ",52.80,""),("main","2–4 PN",53.30,"y"),("main","+ BIỆT THỰ TRÊN KHÔNG",54.10,"c")]),
  ("g7d", 55.62,57.98, "top", [("lbl","Tầm nhìn",56.12,""),("main","CÔNG VIÊN · HỒ",56.64,"c"),("sub","trung tâm",57.40,"")]),
  ("g7e", 58.06,66.43, "map", [("lbl","Ngay trong khu đô thị",58.06,""),("card","TRƯỜNG QUỐC TẾ|ParkCity Hanoi",58.98,"0"),("card","PARKCITY CLUB|Thể thao · thư giãn",60.60,"1"),("card","TTTM THE LINC|Mua sắm",61.44,"2"),("list","HỌC TẬP · SỨC KHỎE · MUA SẮM",63.40,"w|64.50|65.36")]),
- ("g8a", 66.62,73.31, "map", [("lbl","Bố trí",68.18,""),("main","<b class='y4'>4</b> TẦNG ĐỖ XE NỔI",68.84,"c"),("floors","",69.9,"70.36|70.55|70.75|70.98"),("sub","Ánh sáng & thông gió tự nhiên",71.64,"low"),("note","Hình minh họa",69.9,"")]),
- ("g8b", 75.56,77.88, "top", [("main","VỊ TRÍ ĐỖ XE",75.58,"c"),("sub","→ lối đi tới thang máy",76.58,"")]),
+ ("g8a", 66.62,73.31, "map", [("lbl","Bố trí",68.18,""),("main","<b class='y4'>4</b> TẦNG ĐỖ XE NỔI",68.84,"c"),("floors","",69.9,"70.36|70.55|70.75|70.98"),("sub","Ánh sáng · gió tự nhiên",71.62,"low"),("note","Hình minh họa",69.9,"")]),
+ ("g8b", 75.56,77.88, "top", [("main","VỊ TRÍ ĐỖ XE",75.58,"c"),("sub","→ lối đi thang máy",76.56,"")]),
  ("g8c", 78.26,80.43, "top", [("main","THUẬN TIỆN",78.28,"c"),("sub","mỗi ngày",79.94,"")]),
  ("g9a", 82.58,86.50, "top", [("lbl","Để lại số điện thoại",82.60,""),("main","NHẬN MẶT BẰNG",83.86,"c"),("sub","& mẫu hợp đồng chỗ để xe",84.76,"")]),
  ("g9b", 86.52,TOTAL, "end", [("lbl","NHẮN TIN NHẬN",86.60,""),("main","MẶT BẰNG",86.75,"c"),("main","& MẪU HỢP ĐỒNG",86.92,"c"),("name","NGUYỄN NAM",87.40,""),("phone","0986 254 566",87.62,"y")]),
@@ -46,7 +45,7 @@ def item_html(gid, k, it):
     t = text if "<b" in text else html.escape(text)
     if kind == "main":
         cls = "y" if st == "y" else "c"
-        return f'<div class="mainwrap" id="{iid}"><div class="main dark">{t}</div><div class="main lit {cls}">{t}</div></div>'
+        return f'<div class="mainwrap" id="{iid}"><div class="main dark">{t}</div><div class="main lit {cls}" data-layout-allow-occlusion>{t}</div></div>'
     if kind == "pop":  return f'<div class="mainwrap" id="{iid}"><div class="main lit c">{t}</div></div>'
     if kind == "num":  return f'<div class="numwrap" id="{iid}"><div class="num y">{t}</div></div>'
     if kind == "lbl":  return f'<div class="lbl" id="{iid}">{t}</div>'
@@ -54,7 +53,7 @@ def item_html(gid, k, it):
     if kind == "list":
         words = text.split(" · "); parts = "".join(f'<span class="w" id="{iid}-w{j}">{html.escape(w)}</span>' + ('<span class="dot">·</span>' if j < len(words)-1 else "") for j, w in enumerate(words))
         return f'<div class="list {"small" if st.startswith("w") else ""}" id="{iid}">{parts}</div>'
-    if kind == "chip": return f'<div class="chip" id="{iid}" style="top:{760+int(st)*150}px"><span class="ln"></span><span class="tx">{t}</span></div>'
+    if kind == "chip": return f'<div class="chip" id="{iid}" style="top:{660+int(st)*135}px"><span class="ln"></span><span class="tx">{t}</span></div>'
     if kind == "card":
         a, b = text.split("|"); icon = ["🎓","◎","◆"][int(st)]
         return f'<div class="card" id="{iid}" style="top:{700+int(st)*175}px"><div class="ic">{["A","C","L"][int(st)]}</div><div><div class="ct">{html.escape(a)}</div><div class="cs">{html.escape(b)}</div></div></div>'
@@ -93,7 +92,7 @@ css = r"""
 #root{position:absolute;inset:0;font-family:'BVP',sans-serif}
 .grp{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .stack{position:absolute;left:0;width:1080px;display:flex;flex-direction:column;align-items:center;gap:2px}
-.top .stack{top:206px}
+.top .stack{top:280px}
 .map .stack{top:300px}
 .end .stack{top:300px}
 .mainwrap{position:relative;display:block;text-align:center}
@@ -127,7 +126,7 @@ css = r"""
 .podium{position:absolute;left:0;top:150px;width:400px;height:230px;display:flex;flex-direction:column;border:3px solid rgba(255,255,255,.8)}
 .fl{flex:1;border-bottom:2px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:flex-start;padding-left:18px;background:rgba(2,224,254,0)}
 .fl span{font-weight:700;font-size:34px;color:#fff}
-.note{position:absolute;top:944px;left:752px;font-size:26px;color:rgba(255,255,255,.6);font-weight:300;font-style:italic}
+.note{position:absolute;top:944px;left:752px;font-size:30px;color:rgba(255,255,255,.6);font-weight:300;font-style:italic}
 .name{position:absolute;top:1030px;left:0;width:1080px;text-align:center;font-weight:700;font-size:62px;color:#fff;letter-spacing:2px;filter:drop-shadow(3px 4px 6px rgba(0,0,0,.6))}
 .phone{top:1110px}
 .phone .num{font-size:120px;letter-spacing:-1px}
@@ -146,8 +145,8 @@ const A = {
 };
 function fit(){ document.querySelectorAll('.mainwrap').forEach(w=>{ const ms=w.querySelectorAll('.main');
     let fs=112; ms.forEach(m=>m.style.fontSize=fs+'px');
-    while(w.scrollWidth>840 && fs>70){ fs-=2; ms.forEach(m=>m.style.fontSize=fs+'px'); } });
-  document.querySelectorAll('.list:not(.small)').forEach(l=>{ let fs=96; while(l.scrollWidth>860 && fs>60){fs-=2;l.style.fontSize=fs+'px';} }); }
+    while(w.scrollWidth>740 && fs>70){ fs-=2; ms.forEach(m=>m.style.fontSize=fs+'px'); } });
+  document.querySelectorAll('.list:not(.small)').forEach(l=>{ let fs=96; while(l.scrollWidth>760 && fs>60){fs-=2;l.style.fontSize=fs+'px';} }); }
 document.fonts.ready.then(()=>{ fit();
 __ANIMS__
   window.__timelines["ov"] = tl;
