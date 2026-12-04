@@ -29,11 +29,11 @@ G = [
  ("g6a", 30.96,34.17, "top", [("lbl","Căn hộ hình thành trong tương lai",30.96,""),("main","RÕ RÀNG",32.74,"c"),("sub","rất đáng giá",33.02,"")]),
  ("g6b", 35.86,39.94, "top", [("lbl","Đối chiếu ngay khi chọn mua",35.86,""),("list","VỊ TRÍ · THỜI HẠN",36.20,"c|37.16"),("list","CHI PHÍ · ĐIỀU KIỆN",37.70,"c|38.40")]),
  ("g6c", 40.02,43.56, "top", [("lbl","Gia đình có 1 hay",40.02,""),("main","NHIỀU Ô TÔ?",40.72,"c"),("sub","tính phương án ngay từ đầu",41.60,"")]),
- ("g7a", 45.18,51.98, "map", [("lbl","Le Parc Place nằm trong",45.18,""),("main","PARKCITY HANOI",46.70,"y"),("num","77,4 HA",47.96,"y"),("addr","Lê Trọng Tấn · Dương Nội, Hà Nội",49.62,"")]),
+ ("g7a", 43.76,51.98, "map", [("lbl","Bên cạnh phương án đỗ xe",43.76,""),("lbl","Le Parc Place nằm trong",45.18,""),("main","PARKCITY HANOI",46.70,"y"),("num","77,4 HA",47.96,"y"),("addr","Lê Trọng Tấn · Dương Nội, Hà Nội",49.62,"")]),
  ("g7c", 52.02,55.48, "top", [("lbl","Căn hộ",52.80,""),("main","2–4 PN",53.30,"y"),("main","+ BIỆT THỰ TRÊN KHÔNG",54.10,"c")]),
  ("g7d", 55.62,57.98, "top", [("lbl","Tầm nhìn",56.12,""),("main","CÔNG VIÊN · HỒ",56.64,"c"),("sub","trung tâm",57.40,"")]),
  ("g7e", 58.06,66.43, "map", [("lbl","Ngay trong khu đô thị",58.06,""),("card","TRƯỜNG QUỐC TẾ|ParkCity Hanoi",58.98,"0"),("card","PARKCITY CLUB|Thể thao · thư giãn",60.60,"1"),("card","TTTM THE LINC|Mua sắm",61.44,"2"),("list","HỌC TẬP · SỨC KHỎE · MUA SẮM",63.40,"w|64.50|65.36")]),
- ("g8a", 66.62,73.31, "map", [("lbl","Bố trí",68.18,""),("main","<b class='y4'>4</b> TẦNG ĐỖ XE NỔI",68.84,"c"),("floors","",69.9,"70.36|70.55|70.75|70.98"),("sub","Ánh sáng · gió tự nhiên",71.62,"low"),("note","Hình minh họa",69.9,"")]),
+ ("g8a", 66.62,73.31, "map", [("lbl","Trở lại câu chuyện đỗ xe · bố trí",66.62,""),("main","<b class='y4'>4</b> TẦNG ĐỖ XE NỔI",68.84,"c"),("floors","",69.9,"70.36|70.55|70.75|70.98"),("sub","Ánh sáng · gió tự nhiên",71.62,"low"),("note","Hình minh họa",69.9,"")]),
  ("g8b", 75.56,77.88, "top", [("main","VỊ TRÍ ĐỖ XE",75.58,"c"),("sub","→ lối đi thang máy",76.56,"")]),
  ("g8c", 78.26,80.43, "top", [("main","THUẬN TIỆN",78.28,"c"),("sub","mỗi ngày",79.94,"")]),
  ("g9a", 82.58,86.50, "top", [("lbl","Để lại số điện thoại",82.60,""),("main","NHẬN MẶT BẰNG",83.86,"c"),("sub","& mẫu hợp đồng chỗ để xe",84.76,"")]),
@@ -128,8 +128,8 @@ css = r"""
 .fl{flex:1;border-bottom:2px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:flex-start;padding-left:18px;background:rgba(2,224,254,0)}
 .fl span{font-weight:700;font-size:34px;color:#fff}
 .note{position:absolute;top:944px;left:752px;font-size:30px;color:rgba(255,255,255,.6);font-weight:300;font-style:italic}
-.name{position:absolute;top:1030px;left:0;width:1080px;text-align:center;font-weight:700;font-size:62px;color:#fff;letter-spacing:2px;filter:drop-shadow(3px 4px 6px rgba(0,0,0,.6))}
-.phone{top:1110px}
+.name{position:absolute;top:975px;left:0;width:1080px;text-align:center;font-weight:700;font-size:62px;color:#fff;letter-spacing:2px;filter:drop-shadow(3px 4px 6px rgba(0,0,0,.6))}
+.phone{top:1090px}
 .phone .num{font-size:120px;letter-spacing:-1px}
 """
 js = r"""

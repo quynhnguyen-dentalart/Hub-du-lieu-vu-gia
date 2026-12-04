@@ -309,10 +309,16 @@
  },
  {
   "id": "g7a",
-  "start": 45.18,
+  "start": 43.76,
   "end": 51.98,
   "band": "map",
   "items": [
+   {
+    "kind": "lbl",
+    "text": "Bên cạnh phương án đỗ xe",
+    "at": 43.76,
+    "style": ""
+   },
    {
     "kind": "lbl",
     "text": "Le Parc Place nằm trong",
@@ -437,8 +443,8 @@
   "items": [
    {
     "kind": "lbl",
-    "text": "Bố trí",
-    "at": 68.18,
+    "text": "Trở lại câu chuyện đỗ xe · bố trí",
+    "at": 66.62,
     "style": ""
    },
    {

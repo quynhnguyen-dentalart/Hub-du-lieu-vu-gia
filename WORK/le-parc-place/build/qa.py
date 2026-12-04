@@ -50,6 +50,7 @@ while True:
         if k == "A":
             g = cv2.cvtColor(cv2.resize(f,(540,960)), cv2.COLOR_BGR2GRAY)
             fs = fc.detectMultiScale(g, 1.1, 5, minSize=(30,30))
+            fs = [q for q in fs if (q[1] + q[3]/2) < 960*0.5]   # real MC face lives in the upper half (R20); drop false hits on text/shirt
             if len(fs):
                 x,y,w,h = [v*2 for v in max(fs, key=lambda q:q[2])]
                 faces.append((round(t,2), round(h/19.2,1), round((y+h/2)/19.2,1), round((x+w/2)/10.8,1)))
