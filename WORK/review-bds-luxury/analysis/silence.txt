@@ -1,0 +1,62 @@
+silence_start: 7.67259
+silence_end: 7.84156 | silence_duration: 0.16898
+silence_start: 7.87317
+silence_end: 8.0302 | silence_duration: 0.157029
+silence_start: 9.72857
+silence_end: 9.99313 | silence_duration: 0.264558
+silence_start: 10.1053
+silence_end: 10.3804 | silence_duration: 0.27517
+silence_start: 22.1869
+silence_end: 22.3566 | silence_duration: 0.169615
+silence_start: 29.3544
+silence_end: 29.5168 | silence_duration: 0.162381
+silence_start: 33.6062
+silence_end: 33.8401 | silence_duration: 0.2339
+silence_start: 39.0177
+silence_end: 39.2238 | silence_duration: 0.2061
+silence_start: 39.9597
+silence_end: 40.235 | silence_duration: 0.275283
+silence_start: 45.1083
+silence_end: 45.3446 | silence_duration: 0.236304
+silence_start: 46.8712
+silence_end: 47.238 | silence_duration: 0.366825
+silence_start: 48.6652
+silence_end: 48.8862 | silence_duration: 0.220952
+silence_start: 50.4778
+silence_end: 50.7687 | silence_duration: 0.290862
+silence_start: 59.0489
+silence_end: 59.2231 | silence_duration: 0.17424
+silence_start: 63.5494
+silence_end: 63.8366 | silence_duration: 0.287211
+silence_start: 66.2783
+silence_end: 66.5314 | silence_duration: 0.253152
+silence_start: 76.5553
+silence_end: 76.9154 | silence_duration: 0.360045
+silence_start: 76.9671
+silence_end: 77.3006 | silence_duration: 0.33356
+silence_start: 77.7277
+silence_end: 77.9599 | silence_duration: 0.2322
+silence_start: 82.8575
+silence_end: 83.0715 | silence_duration: 0.214082
+silence_start: 88.8432
+silence_end: 89.0861 | silence_duration: 0.24288
+silence_start: 98.072
+silence_end: 98.3598 | silence_duration: 0.2878
+silence_start: 102.439
+silence_end: 102.685 | silence_duration: 0.246417
+silence_start: 102.808
+silence_end: 102.977 | silence_duration: 0.168571
+silence_start: 103.592
+silence_end: 103.745 | silence_duration: 0.152336
+silence_start: 106.493
+silence_end: 106.888 | silence_duration: 0.395102
+silence_start: 109.166
+silence_end: 109.5 | silence_duration: 0.333537
+silence_start: 111.769
+silence_end: 112.014 | silence_duration: 0.245147
+silence_start: 113.519
+silence_end: 113.675 | silence_duration: 0.156803
+silence_start: 113.71
+silence_end: 113.902 | silence_duration: 0.192132
+silence_start: 117.62
+silence_end: 117.823 | silence_duration: 0.202698

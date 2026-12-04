@@ -1,0 +1,6 @@
+# Media nặng / nội dung bên thứ ba: không đưa lên repo
+*.mp4
+*.mov
+*.f32
+*.wav
+WORK/**/frames/
