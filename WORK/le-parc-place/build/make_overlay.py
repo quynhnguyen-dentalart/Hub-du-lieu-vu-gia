@@ -47,7 +47,7 @@ def item_html(gid, k, it):
     if kind == "main":
         cls = "y" if st == "y" else "c"
         return f'<div class="mainwrap" id="{iid}"><div class="main dark">{t}</div><div class="main lit {cls}" data-layout-allow-occlusion>{t}</div></div>'
-    if kind == "pop":  return f'<div class="mainwrap" id="{iid}"><div class="main lit c">{t}</div></div>'
+    if kind == "pop":  return f'<div class="mainwrap" id="{iid}"><div class="main lit c" style="position:relative">{t}</div></div>'
     if kind == "num":  return f'<div class="numwrap" id="{iid}"><div class="num y">{t}</div></div>'
     if kind == "lbl":  return f'<div class="lbl" id="{iid}">{t}</div>'
     if kind == "sub":  return f'<div class="sub{" low" if st=="low" else ""}" id="{iid}">{t}</div>'

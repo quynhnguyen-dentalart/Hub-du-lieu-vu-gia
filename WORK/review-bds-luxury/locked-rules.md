@@ -193,4 +193,8 @@
   - *Lỗi cũ:* đo giọng mono rồi so với nhạc stereo, lệch 3 LU, khiến nhạc nền thấp hơn giọng 13 LU.
   - *Quy chuẩn mới:* so mức giọng/nhạc **trên cùng định dạng kênh** (cùng stereo). Mục tiêu chênh **10 ± 2 LU**.
 
-**Tổng số Locked Rules hiện hành: 49 (R1–R49).**
+- **R50 [BẮT BUỘC] Mọi cụm chữ phải hiển thị thật trên bản xuất.**
+  - *Lỗi cũ:* cụm "TIN ĐƯỢC KHÔNG?" (Hook, giây 3,16–4,77) bị co về 0 px và không hiện ở v1. Kiểu chữ "pop" thiếu khung giữ kích thước, và QA khi đó không phát hiện.
+  - *Quy chuẩn mới:* sau khi render lớp chữ, chạy `qa_overlay.py`. Tại thời điểm cụm đã hiện đủ, **mỗi cụm phải có ≥ 300 px² vùng chữ (tính trên khung 270×480) cho mỗi phần tử**. Có cụm nào không đạt thì không được ghép video.
+
+**Tổng số Locked Rules hiện hành: 50 (R1–R50).**

@@ -7,7 +7,7 @@
     "width": 1080,
     "height": 1920,
     "r_frame_rate": "30/1",
-    "bit_rate": "12870356"
+    "bit_rate": "12897745"
    },
    {
     "codec_name": "aac",
@@ -19,7 +19,7 @@
   ],
   "format": {
    "duration": "92.460000",
-   "bit_rate": "13138688"
+   "bit_rate": "13166069"
   }
  },
  "R31": {
@@ -62,11 +62,11 @@
   "mograph_pct": 39.7
  },
  "R20": {
-  "face_H_pct_median": 15.0,
+  "face_H_pct_median": 15.05,
   "p10": 13.9,
-  "p90": 15.64,
-  "faceY_median": 37.1,
-  "faceX_median": 50.650000000000006
+  "p90": 15.6,
+  "faceY_median": 37.05,
+  "faceX_median": 50.7
  },
  "R16_face_text_overlap_frames": [],
  "R16_text_bands_Aroll": {
@@ -74,15 +74,15 @@
   "top_min": 15.4,
   "bottom_max": 66.1,
   "left_min": 16.7,
-  "right_max": 98.5
+  "right_max": 98.6
  },
  "R35_A": {
-  "luma": 110.2,
-  "std": 46.0,
+  "luma": 110.4,
+  "std": 45.9,
   "sat_pct": 40.3,
   "R_minus_B": 39.4,
-  "p2": 34.9,
-  "p98": 203.3,
+  "p2": 35.0,
+  "p98": 203.2,
   "clip_pct": 0.08
  },
  "R35_B": {
