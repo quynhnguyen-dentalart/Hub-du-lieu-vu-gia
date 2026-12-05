@@ -22,7 +22,7 @@ EDL = [
  # S4 VO mograph bg
  dict(t0=20.04, t1=27.07, kind="BG", src="DJI_0148", s=0.00, rate=0.45),   # v2: J-cut, "Đây," heard over the graphic (R6/R41)
  # S5 A-roll with pause removed (src 2.28-2.45) -> jump punch +7%
- dict(t0=27.07, t1=30.73, kind="A", src="DJI_0106", s=2.45, f0=0.145, f1=0.150),
+ dict(t0=27.07, t1=30.73, kind="A", src="DJI_0106", s=2.45, f0=0.150, f1=0.150),
  # S6 VO
  dict(t0=30.73, t1=34.18, kind="B", src="DJI_0147", s=17.20),
  dict(t0=34.18, t1=37.60, kind="B", src="DJI_0148", s=5.20),
