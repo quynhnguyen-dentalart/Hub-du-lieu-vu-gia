@@ -16,7 +16,8 @@ faces = "\n".join(
 #       pop (heavy number pop), num (huge number pop), chip (yellow callout), card (cyan glass card), addr (pin + text),
 #       floors (podium schematic), note (tiny disclaimer)
 G = [
- ("g1a", 0.03, 3.13, "top", [("lbl","Mua căn hộ",0.03,""),("main","TẶNG SLOT Ô TÔ",0.70,"c"),("sub","định danh · trọn đời",1.60,"")]),
+ ("g1a", 0.03, 1.56, "top", [("main","MUA CĂN HỘ",0.03,"c"),("sub","tặng slot ô tô",0.70,"")]),
+ ("g1b", 1.58, 3.13, "top", [("main","ĐỊNH DANH",1.60,"c"),("sub","trọn đời",2.26,"")]),
  ("g1c", 3.15, 4.77, "top", [("pop","TIN ĐƯỢC KHÔNG?",3.16,"c")]),
  ("g2a", 6.46, 9.05, "top", [("list","TẦNG ĐẸP?",6.50,"c"),("list","VIEW THOÁNG?",7.34,"c"),("list","TIỆN ÍCH?",8.18,"c")]),
  ("g2b", 11.72,13.60, "top", [("lbl","Mua nhà rồi",11.74,""),("main","XE ĐỖ ĐÂU?",12.40,"c")]),
@@ -24,7 +25,7 @@ G = [
  ("g3b", 16.90,18.33, "top", [("lbl","Slot ô tô",16.92,""),("main","ĐỊNH DANH",17.70,"c")]),
  ("g3c", 18.36,20.03, "top", [("lbl","Hợp đồng mua bán",18.38,""),("main","CHỖ ĐỂ XE RIÊNG",18.70,"c")]),
  ("g4a", 20.26,22.50, "top", [("main","ĐỊNH DANH",20.28,"c"),("sub","= chỗ đỗ cụ thể",20.96,"")]),
- ("g4b", 22.54,26.46, "top", [("lbl","Trên mẫu hợp đồng ghi rõ",22.54,""),("chip","CĂN HỘ",24.70,"0"),("chip","TẦNG ĐỂ XE",25.32,"1"),("chip","SỐ SLOT",26.02,"2")]),
+ ("g4b", 22.54,27.05, "top", [("lbl","Trên mẫu hợp đồng ghi rõ",22.54,""),("chip","CĂN HỘ",24.70,"0"),("chip","TẦNG ĐỂ XE",25.32,"1"),("chip","SỐ SLOT",26.02,"2")]),
  ("g5a", 27.88,30.72, "chest", [("lbl","Tên văn bản",27.90,""),("main","HỢP ĐỒNG MUA BÁN",28.88,"c"),("main","CHỖ ĐỂ XE",29.42,"c")]),
  ("g6a", 30.96,34.17, "top", [("lbl","Căn hộ hình thành trong tương lai",30.96,""),("main","RÕ RÀNG",32.74,"c"),("sub","rất đáng giá",33.02,"")]),
  ("g6b", 35.86,39.94, "top", [("lbl","Đối chiếu ngay khi chọn mua",35.86,""),("list","VỊ TRÍ · THỜI HẠN",36.20,"c|37.16"),("list","CHI PHÍ · ĐIỀU KIỆN",37.70,"c|38.40")]),

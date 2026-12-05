@@ -69,5 +69,10 @@ bt = np.array([b[1:] for b in bands]) if bands else np.zeros((0,4))
 OUT["R16_text_bands_Aroll"] = dict(n=len(bands), top_min=float(bt[:,0].min()) if len(bt) else None, bottom_max=float(bt[:,1].max()) if len(bt) else None, left_min=float(bt[:,2].min()) if len(bt) else None, right_max=float(bt[:,3].max()) if len(bt) else None)
 for k, v in col.items():
     v = np.array(v); OUT[f"R35_{k}"] = dict(luma=round(v[:,0].mean(),1), std=round(v[:,1].mean(),1), sat_pct=round(v[:,2].mean(),1), R_minus_B=round(v[:,3].mean(),1), p2=round(v[:,4].mean(),1), p98=round(v[:,5].mean(),1), clip_pct=round(v[:,6].mean(),2))
-json.dump(OUT, open("QA_report_v1.json","w"), ensure_ascii=False, indent=1, default=float)
+# R4: hook (first scene) must carry 3-4 consecutive text groups of 1.5-2.7 s
+hook_end = json.load(open("build/timeline_audio.json"))["scenes"][0]["end"]
+hg = [g for g in plan if g["start"] < hook_end]
+OUT["R4"] = dict(groups=len(hg), durations=[round(g["end"]-g["start"],2) for g in hg], ok=3 <= len(hg) <= 4 and all(1.5 <= g["end"]-g["start"] <= 2.7 for g in hg))
+OUT["R6_ok"] = min(alen) >= 0.8
+json.dump(OUT, open(sys.argv[2] if len(sys.argv) > 2 else "QA_report_v1.json","w"), ensure_ascii=False, indent=1, default=float)
 print(json.dumps(OUT, ensure_ascii=False, indent=1, default=float)[:6000])

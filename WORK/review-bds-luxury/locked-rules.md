@@ -155,3 +155,42 @@
 | R31 | Độ to | ebur128 | −14 ±1 LUFS, TP ≤ −1 dBTP |
 | R32 | Giọng vs nhạc | Đo trên từng stem | 8–12 LU |
 | R35 | Màu | Thống kê RGB/HSV | Trong ngưỡng |
+
+---
+
+## J. Quy tắc bổ sung từ thực chiến (dự án Le Parc Place, v1 → v2)
+
+Định dạng: **[Lỗi cũ cần tránh] → [Quy chuẩn mới khóa cứng]**. Nguồn: các lỗi tự phát hiện khi dựng và QA v1 (chưa có góp ý trực tiếp của Sếp).
+
+- **R40 [BẮT BUỘC] Dấu tiếng Việt chồng tầng.**
+  - *Lỗi cũ:* chữ tô chuyển màu (`background-clip:text`) làm mất dấu thanh nằm trên mũ: "ĐỒNG" hiện thành "ĐÔNG", "CHỖ ĐỂ" thành "CHÔ ĐÊ". Dấu nặng dưới chữ cũng mất ("TẾ" hiện thành "TÊ").
+  - *Quy chuẩn mới:* mọi khối chữ tô chuyển màu phải có **đệm trên ≥ 0,34 em** và **đệm dưới ≥ 0,14 em** (bù lại bằng margin âm). Trước khi render, **bắt buộc soi phóng to** ít nhất 1 cụm có "Ồ/Ỗ/Ể/Ặ/Ệ".
+- **R41 [BẮT BUỘC] Không để cảnh A-Roll ngắn hơn 0,8 s khi cắt bỏ khoảng lặng đầu câu.**
+  - *Lỗi cũ:* cắt bỏ khoảng lặng 475 ms sau từ "Đây," tạo ra mẩu A-Roll chỉ 0,6 s (vi phạm R6).
+  - *Quy chuẩn mới:* nếu mẩu A-Roll trước điểm cắt < 0,8 s thì dùng **J-cut**: cho tiếng nói đè lên cuối cảnh trước, hình chuyển sang người nói ngay tại khoảng lặng đã rút.
+- **R42 [BẮT BUỘC] Hook phải có đủ 3–4 cụm chữ.**
+  - *Lỗi cũ:* gộp cụm chữ đầu cho dễ đọc, khiến Hook chỉ còn 2 cụm (vi phạm R4).
+  - *Quy chuẩn mới:* Hook ≤ 5 s thì chia **3 cụm, mỗi cụm 1,5–1,6 s**. Từ khóa nói đầu tiên làm tầng chính của cụm 1, phần lời tiếp theo xuống tầng phụ. Không được dồn tầng chính xuất hiện sớm hơn lời nói (R19).
+- **R43 [BẮT BUỘC] Chữ không được đè lên đỉnh đầu khi MC tiến lại gần máy.**
+  - *Lỗi cũ:* cụm 2–3 dòng ở dải TRÊN chạm tóc hoặc đỉnh đầu (giây 14,6 và 30,0 của v1).
+  - *Quy chuẩn mới:* với cảnh A-Roll, nếu cụm chữ cao **> 12% H** (từ 2 dòng chính trở lên) hoặc MC di chuyển trong cảnh, đặt ở **dải NGỰC (bắt đầu từ 52,6% H)**. Đáy cụm chữ ở dải TRÊN phải cách đỉnh tóc ≥ 2% H.
+- **R44 [BẮT BUỘC] Cỡ mặt đo trên bản xuất, không đo trên source.**
+  - *Lỗi cũ:* hệ số hiệu chỉnh ước lượng sai khiến mặt lúc 11% (quá nhỏ), lúc 19% (quá to).
+  - *Quy chuẩn mới:* zoom theo **cỡ mặt thực đo từng khung** (Haar, làm mượt 1,2 s). Sau render, đo lại trên `base.mp4` ở ≥ 15 mốc. Chỉ chấp nhận khi P10–P90 nằm trong **13–17% H**.
+- **R45 [BẮT BUỘC] Self-QA phải lọc nhận diện mặt sai.**
+  - *Lỗi cũ:* bộ nhận diện bắt nhầm cụm chữ trên áo thành "mặt", báo chồng lấn giả.
+  - *Quy chuẩn mới:* chỉ tính mặt có tâm nằm ở **nửa trên khung (< 50% H)**. Mọi cảnh báo chồng lấn phải được **xác nhận bằng ảnh khung** trước khi sửa.
+- **R46 [BẮT BUỘC] Không để khung motion graphic trống chữ quá 1,5 s.**
+  - *Lỗi cũ:* đầu cảnh bản đồ 7 và 8 có khoảng 1,6 s nền tối không có chữ.
+  - *Quy chuẩn mới:* mọi đoạn nền motion graphic phải có **nhãn đầu tiên trong vòng ≤ 0,3 s** kể từ lúc lời nói bắt đầu, lấy đúng cụm lời đang nói.
+- **R47 [BẮT BUỘC] Thẻ hoặc khối đồ họa không được chồng lên nhau.**
+  - *Lỗi cũ:* dòng "HỌC TẬP · SỨC KHỎE · MUA SẮM" đè lên thẻ thứ 3; tên "NGUYỄN NAM" bị số điện thoại đè.
+  - *Quy chuẩn mới:* các khối đặt tuyệt đối phải **cách nhau ≥ 24 px** theo trục Y. Trước khi render, kiểm tra bằng ảnh tại thời điểm **tất cả phần tử của cụm đã hiện đủ**.
+- **R48 [BẮT BUỘC] Self-QA tự động cho mọi quy tắc BẮT BUỘC có thể đo.**
+  - *Lỗi cũ:* QA v1 không kiểm R4 và R6, nên lọt lỗi.
+  - *Quy chuẩn mới:* `qa.py` phải xuất kết quả **đạt/không đạt** cho R1, R3, R4, R6, R7, R16, R19, R20, R28, R31, R32, R35. Thiếu một mục thì không được bàn giao.
+- **R49 [BẮT BUỘC] Lời nói thu bằng mic mono khi đo độ to.**
+  - *Lỗi cũ:* đo giọng mono rồi so với nhạc stereo, lệch 3 LU, khiến nhạc nền thấp hơn giọng 13 LU.
+  - *Quy chuẩn mới:* so mức giọng/nhạc **trên cùng định dạng kênh** (cùng stereo). Mục tiêu chênh **10 ± 2 LU**.
+
+**Tổng số Locked Rules hiện hành: 49 (R1–R49).**

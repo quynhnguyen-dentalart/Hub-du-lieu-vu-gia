@@ -2,25 +2,39 @@
  {
   "id": "g1a",
   "start": 0.03,
-  "end": 3.13,
+  "end": 1.56,
   "band": "top",
   "items": [
    {
-    "kind": "lbl",
-    "text": "Mua căn hộ",
-    "at": 0.03,
-    "style": ""
-   },
-   {
     "kind": "main",
-    "text": "TẶNG SLOT Ô TÔ",
-    "at": 0.7,
+    "text": "MUA CĂN HỘ",
+    "at": 0.03,
     "style": "c"
    },
    {
     "kind": "sub",
-    "text": "định danh · trọn đời",
+    "text": "tặng slot ô tô",
+    "at": 0.7,
+    "style": ""
+   }
+  ]
+ },
+ {
+  "id": "g1b",
+  "start": 1.58,
+  "end": 3.13,
+  "band": "top",
+  "items": [
+   {
+    "kind": "main",
+    "text": "ĐỊNH DANH",
     "at": 1.6,
+    "style": "c"
+   },
+   {
+    "kind": "sub",
+    "text": "trọn đời",
+    "at": 2.26,
     "style": ""
    }
   ]
@@ -174,7 +188,7 @@
  {
   "id": "g4b",
   "start": 22.54,
-  "end": 26.46,
+  "end": 27.05,
   "band": "top",
   "items": [
    {
